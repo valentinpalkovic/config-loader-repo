@@ -1,0 +1,68 @@
+{
+  "name": "@monorepo/storybook",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "typecheck": "yarn tsc -p tsconfig.app.json"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@monorepo/foobar": "workspace:*",
+    "@chromatic-com/storybook": "^5.0.1",
+    "@eslint/js": "^9.39.1",
+    "@storybook/addon-a11y": "^10.3.0-alpha.14",
+    "@storybook/addon-docs": "^10.3.0-alpha.14",
+    "@storybook/addon-mcp": "^0.3.4",
+    "@storybook/addon-vitest": "^10.3.0-alpha.14",
+    "@storybook/cli": "10.3.0-alpha.14",
+    "@storybook/react-vite": "^10.3.0-alpha.14",
+    "@storybook/test-runner": "latest",
+    "@types/aria-query": "^5.0.4",
+    "@types/lodash-es": "^4.17.12",
+    "@types/node": "^24.10.1",
+    "@types/prop-types": "^15.7.15",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "@vitest/browser-playwright": "^4.0.18",
+    "@vitest/coverage-v8": "^4.0.18",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "eslint-plugin-storybook": "^10.3.0-alpha.14",
+    "globals": "^16.5.0",
+    "happy-dom": "^20.8.3",
+    "lodash-es": "^4.17.23",
+    "playwright": "^1.58.2",
+    "prop-types": "^15.8.1",
+    "storybook": "^10.3.0-alpha.14",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.48.0",
+    "uuid": "^13.0.0",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18"
+  },
+  "imports": {
+    "#utils": {
+      "storybook": "./template-stories/core/utils.mock.ts",
+      "default": "./template-stories/core/utils.ts"
+    },
+    "#*": [
+      "./*",
+      "./*.ts",
+      "./*.tsx",
+      "./*.js",
+      "./*.jsx"
+    ]
+  }
+}
