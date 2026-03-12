@@ -1,3 +1,1 @@
-export const foo: string = "bar";
-
-console.log("hello world");
+export * from './foo.js'
